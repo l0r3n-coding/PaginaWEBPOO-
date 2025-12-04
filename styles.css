@@ -1,0 +1,256 @@
+/* 🎨 ============= VARIABLES DE COLOR ============= */
+/* Se definen colores para reutilizarlos con var(--nombre) */
+:root {
+  --bg: #0b0b0c;        /* color de fondo principal (negro) */
+  --panel: #121214;     /* color de paneles y secciones */
+  --ink: #f3f3f3;       /* color del texto principal (blanco grisáceo) */
+  --muted: #b8b8bb;     /* color del texto secundario (gris) */
+  --accent: #ff6a00;    /* color naranja neón para botones o detalles */
+}
+
+/* 🧱 ============= RESETEO GENERAL ============= */
+/* Elimina márgenes por defecto y aplica la fuente general */
+* {
+  box-sizing: border-box;  /* evita que los padding alteren los tamaños */
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);   /* usa el fondo negro */
+  color: var(--ink);       /* texto blanco */
+  font-family: system-ui, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+a {
+  color: var(--ink);        /* enlaces del mismo color del texto */
+  text-decoration: none;    /* sin subrayado */
+}
+
+img {
+  max-width: 100%;          /* las imágenes no se salen del contenedor */
+  display: block;
+}
+
+/* 🧭 ============= BARRA SUPERIOR (HEADER) ============= */
+.topbar {
+  position: sticky;         /* se queda pegada arriba al hacer scroll */
+  top: 0;
+  z-index: 10;              /* se mantiene por encima del resto */
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: .75rem 1rem;
+  background: rgba(18,18,20,.8);  /* semi-transparente */
+  backdrop-filter: blur(6px);     /* efecto de desenfoque */
+  border-bottom: 1px solid #1e1e20;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  font-weight: 700;
+}
+
+.brand-logo {
+  height: 36px;             /* tamaño del logo */
+}
+
+.menu-btn {
+  font-size: 1.2rem;
+  background: none;
+  border: 1px solid #2a2a2d;
+  border-radius: .5rem;
+  color: var(--ink);
+  padding: .25rem .5rem;
+}
+
+/* Navegación */
+.nav {
+  margin-left: auto;        /* empuja el menú a la derecha */
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.nav a {
+  opacity: .9;
+  padding: .25rem .5rem;
+  border-radius: .4rem;
+}
+
+.nav a:hover {
+  background: #1a1a1d;      /* efecto al pasar el cursor */
+}
+
+/* 🌅 ============= SECCIÓN PRINCIPAL (HERO) ============= */
+.hero {
+  min-height: 72vh;         /* ocupa el 72% del alto de la pantalla */
+  display: grid;
+  place-items: center;      /* centra vertical y horizontalmente */
+  background: radial-gradient(1200px 600px at 10% 20%, #1a1a1d 0, transparent 60%),
+              radial-gradient(1000px 500px at 90% 10%, #1a1a1d 0, transparent 60%);
+}
+
+.hero-inner {
+  text-align: center;
+  max-width: 800px;
+  padding: 4rem 1rem;
+}
+
+.hero-logo {
+  width: 400px;
+  margin: auto;
+  filter: drop-shadow(0 0 12px rgba(255,106,0,.3));
+}
+
+/* 🔠 ============= TÍTULOS Y TEXTOS ============= */
+h1 {
+  font-size: clamp(2rem, 4vw, 3rem); /* cambia según tamaño de pantalla */
+  margin: .5rem 0;
+}
+
+.lead {
+  color: var(--muted);
+  font-size: 1.05rem;
+  margin: .75rem auto 1.25rem;
+  max-width: 48ch;          /* limita el ancho del texto */
+}
+
+/* 🔘 ============= BOTONES ============= */
+.btn {
+  display: inline-block;
+  background: var(--accent);
+  color: #111;
+  padding: .7rem 1rem;
+  border-radius: .6rem;
+  font-weight: 700;
+}
+
+.btn.ghost {
+  background: transparent;
+  border: 1.5px solid var(--accent);
+  color: var(--ink);
+}
+
+/* 🧩 ============= SECCIONES GENERALES ============= */
+.section {
+  padding: 4rem 1rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* versión alternativa con fondo más oscuro */
+.section.alt {
+  background: linear-gradient(180deg, #121214 0, #0f0f11 100%);
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin: 0 0 1rem;
+}
+
+/* Tarjetas (misión, visión, valores) */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid #1c1c20;
+  border-radius: .8rem;
+  padding: 1rem;
+}
+
+/* Listas de puntos */
+.bullets {
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+/* Grilla de dos columnas (módulos) */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+/* 👥 ============= EQUIPO ============= */
+.team {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.member {
+  background: var(--panel);
+  border: 1px solid #1c1c20;
+  border-radius: .8rem;
+  padding: 1rem;
+}
+
+/* 📅 ============= CRONOGRAMA ============= */
+.timeline {
+  display: grid;
+  gap: .75rem;
+}
+
+.timeline li {
+  background: var(--panel);
+  border-left: 4px solid var(--accent);
+  padding: 1rem;
+  border-radius: .25rem;
+  color: var(--muted);
+}
+
+.timeline strong {
+  color: var(--ink);
+}
+
+/* 🦶 ============= PIE DE PÁGINA ============= */
+.footer {
+  padding: 2rem 1rem;
+  text-align: center;
+  color: var(--muted);
+  border-top: 1px solid #1e1e20;
+}
+
+/* 📱 ============= RESPONSIVE (pantallas pequeñas) ============= */
+@media (max-width: 900px) {
+  /* Oculta el menú normal y muestra el hamburguesa */
+  .nav {
+    display: none;
+    position: absolute;
+    right: 1rem;
+    top: 58px;
+    background: #161618;
+    border: 1px solid #242428;
+    border-radius: .75rem;
+    padding: .5rem;
+    flex-direction: column;
+  }
+
+  /* Cuando el JS agrega la clase “open”, se muestra */
+  .nav.open {
+    display: flex;
+  }
+}
+
+/* Distribución de proyectos en grid */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+  gap: 1.5rem;
+}
+
+.project h3 {
+  margin-top: 0;
+}
+
+.project h4, .project h5 {
+  margin-top: 1rem;
+}
+

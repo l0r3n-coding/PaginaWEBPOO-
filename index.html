@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CodeBOMB Software — Portafolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <button class="menu-btn" aria-label="Abrir menú" aria-controls="nav" aria-expanded="false">☰</button>
+
+    <!-- Marca / logo -->
+    <a class="brand" href="#inicio">
+      <img src="assets/logo.png" alt="CodeBOMB Software" class="brand-logo">
+      <span class="brand-name">CodeBOMB Software</span>
+    </a>
+
+    <!-- Navegación -->
+    <nav id="nav" class="nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#empresa">Empresa</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#equipo">Equipo</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= INICIO ================= -->
+    <section id="inicio" class="hero">
+      <div class="hero-inner">
+        <img src="assets/logo2.jpg" alt="Logo CodeBOMB" class="hero-logo">
+        <h1>Somos CodeBOMB Software</h1>
+        <p class="lead">
+          Equipo de desarrollo que crea software explosivo en impacto y sólido en arquitectura.
+          Nos especializamos en soluciones académicas, empresariales y proyectos a medida.
+        </p>
+        <a class="btn" href="#proyectos">Ver proyectos</a>
+      </div>
+    </section>
+
+    <!-- ================= EMPRESA ================= -->
+    <section id="empresa" class="section">
+      <h2>¿Quiénes somos?</h2>
+      <p>
+        <strong>CodeBOMB Software</strong> es una empresa de desarrollo de software que combina 
+        creatividad y precisión. Estamos enfocados en crear soluciones explosivas en innovación 
+        y rendimiento. Nos especializamos en sistemas inteligentes y escalables que transforman 
+        la experiencia del usuario.
+      </p>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Misión</h3>
+          <p>
+            Desarrollar soluciones tecnológicas inteligentes, potentes y escalables que impulsen la 
+            transformación digital de nuestros clientes mediante software de alto rendimiento, 
+            diseño creativo y enfoque en la experiencia del usuario.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Visión</h3>
+          <p>
+            Convertirnos en la empresa líder en desarrollo de software innovador en Latinoamérica, 
+            reconocida por la potencia de nuestras soluciones, la calidad de nuestro código y 
+            la capacidad de transformar procesos tradicionales en experiencias digitales 
+            extraordinarias.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Valores</h3>
+          <p>
+            Responsabilidad · Trabajo en equipo · Creatividad  
+            Aprendizaje continuo · Compromiso con el cliente
+            Evolución constante
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= PROYECTOS ================= -->
+    <section id="proyectos" class="section alt">
+      <h2>Proyectos</h2>
+
+      <div class="projects-grid">
+
+        <!-- Proyecto 1: Cine-TICs -->
+        <article class="card project">
+          <h3>Cine-TICs · Sistema de gestión para cines</h3>
+
+          <p>
+            Sistema integral para la gestión de cines de la empresa
+            <strong>RoboTICs</strong>. Administra sucursales, cartelera, ventas de boletos, alimentos, 
+            empleados, reportes y simulación operativa.
+          </p>
+
+          <h4>Objetivo del sistema</h4>
+          <ul class="bullets">
+            <li>Venta de boletos y control de salas.</li>
+            <li>Inventario por sucursal y venta de productos.</li>
+            <li>Gestión de empleados, stock y funciones.</li>
+            <li>Programa de Lealtad para clientes con puntos, niveles y recompensas.</li>
+            <li>Simulación con S.I.G.A. y asistente IA Rob.</li>
+          </ul>
+
+          <h4>Tecnología utilizada</h4>
+          <ul class="bullets">
+            <li>Java con NetBeans.</li>
+            <li>Arquitectura MVC.</li>
+            <li>Archivos de texto para un mejor control (Productos, Clientes, Empleados, Ventas, etc.).</li>
+            <li>Diagramas UML: clases, casos de uso, actividades, estados, objetos y secuencia.</li>
+          </ul>
+
+          <h4>Rol de CodeBOMB Software</h4>
+          <ul class="bullets">
+            <li>Análisis de requerimientos.</li>
+            <li>Diseño del modelo de clases y diagramas UML.</li>
+            <li>Implementación en Java.</li>
+            <li>Pruebas, validaciones y documentación.</li>
+          </ul>
+        </article>
+
+        <!-- Proyecto 2: Aerolíneas Goodman -->
+        <article class="card project">
+          <h3>Aerolíneas Goodman · Optimización de compra y operación interna</h3>
+
+          <p>
+            Proyecto enfocado en mejorar el rendimiento y experiencia del usuario en la compra de vuelos,
+            optimizando procesos internos de asignación, ordenamiento y recomendación de rutas.
+          </p>
+
+          <h4>Problemas detectados</h4>
+          <ul class="bullets">
+            <li>Asignación ineficiente de asientos.</li>
+            <li>Recomendaciones poco precisas.</li>
+            <li>Tiempos de respuesta lentos por exceso de datos.</li>
+          </ul>
+
+          <h4>Solución desarrollada</h4>
+          <h5>1. Algoritmo Greedy para asignación de asientos</h5>
+          <p class="bullets">
+            Aprovecha cada asiento disponible evitando huecos y acelerando el abordaje.
+          </p>
+
+          <h5>2. Sistema de recomendación mediante recursividad</h5>
+          <p class="bullets">
+            Analiza rutas, precios y tiempos para sugerir la mejor opción personalizada.
+          </p>
+
+          <h5>3. QuickSort para ordenar vuelos en milisegundos</h5>
+          <p class="bullets">
+            Ordena horarios, precios y disponibilidad casi al instante, 
+            mejorando la fluidez de búsqueda.
+          </p>
+
+          <h4>Impacto</h4>
+          <ul class="bullets">
+            <li>Menores tiempos de carga.</li>
+            <li>Asignación más eficiente en vuelos llenos.</li>
+            <li>Recomendaciones más útiles para clientes.</li>
+            <li>Interfaz más rápida y fluida.</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ================= EQUIPO ================= -->
+    <section id="equipo" class="section">
+      <h2>Equipo</h2>
+      <div class="team">
+        <article class="member">
+          <h3>Lorena Martínez Pérez</h3>
+          <p>Líder de desarrollo · Arquitectura MVC</p>
+        </article>
+        <article class="member">
+          <h3>Saúl Gutiérrez Anaya</h3>
+          <p>Backend Developer · Gestión de archivos</p>
+        </article>
+        <article class="member">
+          <h3>Monserrat Garduño Martínez</h3>
+          <p>UI/UX · Diseñadora de Presentación · Programadora de apoyo.</p>
+        </article>
+        <article class="member">
+          <h3>Valente Aquino Gracia</h3>
+          <p>Analista de requerimientos · Diseñador de Diagramas UML · Programador de apoyo.</p>
+        </article>
+        <article class="member">
+          <h3>Axhel Franky Catalan Alvarado</h3>
+          <p>Analista de Requerimientos · Gestor Comercial · Lógica del sistema.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= CONTACTO ================= -->
+    <section id="contacto" class="section alt">
+      <h2>Contacto</h2>
+      <p>
+        <strong>Correo:</strong> contacto@codebomb.mx ·
+        <strong>Tel:</strong> +52 55 3226 4597
+      </p>
+      <p>
+        <em>“Cada línea de código debe ser una explosión de eficiencia y creatividad.”</em>
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © <span id="year"></span> CodeBOMB Software.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
